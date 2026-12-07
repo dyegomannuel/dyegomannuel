@@ -1,7 +1,7 @@
 # Olá, eu sou o Dyego Melo 👋
 
 ## Sobre mim
-Meu nome é **Dyego Melo** e sou estudante do **Ensino Médio**. Comecei a estudar programação no segundo semestre de 2024 e, desde então, venho me apaixonando cada vez mais por essa área incrível. Minha base está bem consolidada na linguagem **C** e, atualmente, estou me aprofundando em **FRAMEWORKS/API**. 🚀
+Meu nome é **Dyego Melo** recentemente concluí o **Ensino Médio**. Comecei a estudar programação no segundo semestre de 2024 e, desde então, venho me apaixonando cada vez mais por essa área incrível. Minha base está bem consolidada na linguagem **C** e, atualmente, estou me aprofundando em **FRAMEWORKS/API**. 🚀
 
 Estou sempre em busca de novos desafios e aprendizados, então, se você tem algum projeto interessante ou uma ideia que gostaria de compartilhar, fique à vontade para me chamar! 😄
 
